@@ -204,7 +204,7 @@ Screenshots of the Postman testing results can be included in the project report
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/iammoubee/SpringBootRestAPI/tree/main
 ```
 
 ### Step 2: Open the Project
